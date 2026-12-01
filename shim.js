@@ -52,7 +52,7 @@
   i.onchange=function(){var f=i.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var o=JSON.parse(r.result);if(!o['fuel-mvp-v2'])throw 0;
    KEYS.forEach(function(k){if(o[k]!=null)localStorage.setItem(k,o[k])});if(SYNC)localStorage.setItem('fuel-forceup','1');location.reload()}catch(e){alert('الملف غير صالح')}};r.readAsText(f)};i.click()};
  window.addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');
-  d.style.cssText='position:fixed;left:8px;bottom:8px;z-index:50;display:flex;gap:6px;font:12px Cairo,Tahoma,sans-serif';
+  d.id='bkbar';d.style.cssText='position:fixed;left:8px;bottom:8px;z-index:50;display:flex;gap:6px;font:12px Cairo,Tahoma,sans-serif';
   d.innerHTML='<button onclick="backupData()" style="padding:6px 10px;border-radius:8px;border:1px solid #888;background:#fff;cursor:pointer">نسخة احتياطية</button><button onclick="restoreData()" style="padding:6px 10px;border-radius:8px;border:1px solid #888;background:#fff;cursor:pointer">استرجاع</button>';
   document.body.appendChild(d)});
 })();
