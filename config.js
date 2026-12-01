@@ -1,0 +1,2 @@
+/* بيانات مشروع Supabase للمزامنة */
+window.SYNC_CONFIG={url:'https://kybsjgvdruqoycpjondm.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt5YnNqZ3ZkcnVxb3ljcGpvbmRtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYxMDY4MDAsImV4cCI6MjExMTY4MjgwMH0.dSbMyZYEGxlKQE03wApUTG8h_JRLZMgp8pHdzqRCTWo'};
